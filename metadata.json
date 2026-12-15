@@ -1,0 +1,6 @@
+{
+  "name": "餘白日本 · YOHAKU",
+  "description": "以「間」與「侘寂」為尺度的日本美學慢旅指南，收錄古都禪寺、現代建築、山林溫泉與四季巡禮。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
